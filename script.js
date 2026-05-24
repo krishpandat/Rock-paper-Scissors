@@ -8,9 +8,9 @@ const history = [];
 
 const choices = ["rock", "paper", "scissors"];
 const choiceEmojis = {
-    rock: "✊",
-    paper: "✋",
-    scissors: "✌️"
+    rock: "✊🏻",
+    paper: "🫱🏻",
+    scissors: "✌🏻"
 };
 
 const userChoiceText = document.getElementById("userChoice");
@@ -50,7 +50,7 @@ function setResultState(stateClass) {
 function getOutcome(userChoice, computerChoice) {
     if (userChoice === computerChoice) {
         return {
-            text: "🤝 It's a Draw!",
+            text: " 🫱🏻‍🫲🏻It's a Draw!",
             winner: "draw",
             stateClass: "state-draw"
         };
